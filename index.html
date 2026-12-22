@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel Doda's Palace venues</title>
+<meta name="claude:search" content="A venue directory page for Hotel Doda's Palace in Raja Park, Jaipur, linking to the websites of its three outlets: ATMOS terrace lounge, HIVE bar and restaurant, and The BARgain sports bar. Each venue has a full-width panel with its floor, description, hours, phone and a link to its site. Refined hotel style: serif headings, white ground, deep indigo, walnut and charcoal panels, like a luxury hotel dining page or link-in-bio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#151517,#f2f0ec);--mut:light-dark(#5d5d63,#a9a7a2);--line:light-dark(#e4e2de,#2a2a2d);--ind:#23348c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.mark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:600}
+.top nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{color:var(--ink)}
+.intro{padding:56px 0 40px}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.intro p.loc{margin:0 0 14px;font-size:15px;color:var(--mut)}
+.intro h1{font-size:clamp(44px,7vw,76px)}
+.intro p.lead{margin:0;font-size:17px;color:var(--mut);max-width:34em}
+@media(max-width:760px){.intro{padding:36px 0 28px}.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <span class="mark">Doda's Palace</span>
+    <nav aria-label="Venues"><a href="#atmos">ATMOS</a><a href="#hive">HIVE</a><a href="#bargain">The BARgain</a></nav>
+  </div>
+</header>
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <p class="loc">Raja Park, Jaipur</p>
+      <h1>Dining &amp; lounges at Hotel Doda's Palace</h1>
+    </div>
+    <p class="lead">Three venues, from the rooftop terrace to the basement sports bar. Choose one to see its menu, photos and reservations.</p>
+  </div>
+</section>
+
+<style>
+.venues{display:grid;gap:0}
+.v{color:#f4f1ec;padding:clamp(36px,6vw,72px) 0}
+.v .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) auto;gap:20px 48px;align-items:center}
+.v .floor{margin:0 0 8px;font-size:14px;font-weight:500;opacity:.75}
+.v h2{font-size:clamp(46px,7vw,84px);letter-spacing:.01em}
+.v .sub{margin:6px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;opacity:.85}
+.v p.d{margin:0 0 16px;font-size:16px;opacity:.88;max-width:34em}
+.v dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;font-size:15px;border-top:1px solid rgba(255,255,255,.22);padding-top:14px}
+.v dt{opacity:.65}.v dd{margin:0}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid rgba(255,255,255,.7);color:#fff;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;transition:background .2s,color .2s}
+.go:hover{background:#fff;color:#151517}
+.go:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.go svg{width:16px;height:16px}
+@media(max-width:900px){.v .wrap{grid-template-columns:minmax(0,1fr)}.go{justify-content:center;width:100%}}
+</style>
+<main class="venues" id="list"></main>
+
+<style>
+footer{padding:36px 0 44px;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer p{margin:0}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Hotel Doda's Palace, Lane No. 2, Raja Park, Jaipur 302004</p>
+    <p>Powered by Tap'd</p>
+  </div>
+</footer>
+
+<script>
+{
+  const V = [
+    {id:'atmos', bg:'#23348c', floor:'Rooftop', name:'ATMOS', sub:'The Terrace Lounge', d:'Cocktails, food and live music on the open-air terrace above the city.', rows:[['Phone','+91 93143 98798'],['Instagram','@atmos_theterracelounge']], url:'https://atmos-dun.vercel.app/'},
+    {id:'hive', bg:'#3a2419', floor:'Ground floor', name:'HIVE', sub:'Bar & Restaurant', d:'All-day dining with North Indian, Rajasthani and Italian kitchens, a full bar and live music in the evenings.', rows:[['Hours','Daily, 12 noon – midnight'],['Phone','+91 63769 88595']], url:'https://hive-ten-rho.vercel.app/'},
+    {id:'bargain', bg:'#18181b', floor:'Basement', name:'The BARgain', sub:'Sports Bar & Lounge', d:'Live matches on big screens, pool tables, leather booths and house-infused cocktails.', rows:[['Hours','Daily, 11 am – midnight'],['Phone','+91 63769 88595']], url:'https://bargain-website-eight.vercel.app/'}
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const arrow = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>';
+  document.getElementById('list').innerHTML = V.map(v => `
+    <section class="v" id="${v.id}" style="background:${v.bg}">
+      <div class="wrap">
+        <div>
+          <p class="floor">${esc(v.floor)}</p>
+          <h2>${esc(v.name)}</h2>
+          <p class="sub">${esc(v.sub)}</p>
+        </div>
+        <div>
+          <p class="d">${esc(v.d)}</p>
+          <dl>${v.rows.map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>
+        </div>
+        <a class="go" href="${v.url}">Visit website ${arrow}</a>
+      </div>
+    </section>`).join('');
+}
+</script>
+</body>
+</html>
